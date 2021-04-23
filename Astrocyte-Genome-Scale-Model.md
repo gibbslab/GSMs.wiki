@@ -1,0 +1,1 @@
+This page describes the Astrocyte Genome Scale Model created by our team, and headed by Daniel Osorio, as part of his master degree in Bioinformatics at National University of Colombia.
